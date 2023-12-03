@@ -1,0 +1,1 @@
+To use PSL1GHT you first want to set up the environment, after doing that you can try to compile and run the samples or writing code.
